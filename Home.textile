@@ -4,7 +4,8 @@ Install dependency
 -> composer install
 -> npm install
 
-Create Admin User and Initial Book Data (It will take some time for pulling book and its image data)
+Migrate DB Schema and Create Admin User and Initial Book Data (It will take some time for pulling books and its image data)
+php artisan migrate
 php artisan db:seed 
 
 
