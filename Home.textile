@@ -1,0 +1,25 @@
+Installation Guide
+
+Install dependency
+-> composer install
+-> npm install
+
+Create Admin User and Initial Book Data (It will take some time for pulling book and its image data)
+php artisan db:seed 
+
+
+Run in local development
+npm run watch
+php  artisan serve
+
+Frontend URL
+localhost:8000
+
+Backend URL
+localhost:8000/admin
+admin@gmail.com / admin@123
+
+
+
+
+
